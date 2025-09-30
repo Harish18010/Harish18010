@@ -1,5 +1,5 @@
 ## Hi there 
-# Hi, I'm [Harish Kumar N P] 
+# Hi, I'm Harish Kumar N P
 
 Welcome to my GitHub! I'm an Electronics and Communication Engineering student at **IIT Guwahati** (ECE'27).
 
