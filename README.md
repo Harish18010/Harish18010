@@ -19,7 +19,7 @@ I'm fascinated by the power of AI to solve complex problems and am passionate ab
 
 * **Programming & Development Tools**
     * *Languages:* **Python, C++, SQL, HTML/CSS.**
-    * *Tools:* **Git, GitHub, Docker, Jupyter, Google Colab.**
+    * *Tools:* **Git, GitHub, Jupyter, Google Colab.**
 
 ---
 
