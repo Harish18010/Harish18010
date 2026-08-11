@@ -1,27 +1,38 @@
-## Hi there 
-# Hi, I'm Harish Kumar N P
+### Hi there 👋
 
-Welcome to my GitHub! I'm an Electronics and Communication Engineering student at **IIT Guwahati** (ECE'27).
+## Hi, I'm Harish Kumar N P
 
-I'm fascinated by the power of AI to solve complex problems and am passionate about the entire lifecycle of machine learning, from data preprocessing to model deployment. You can find my work on a variety of projects in my repositories.
+Welcome to my GitHub! I'm an Electronics and Communication Engineering student at **IIT Guwahati** (ECE'27), currently working as an **AI Engineer Intern**, building credit-risk models in production.
 
----
-
-###  I'm interested in and skilled in...
-
-* **Generative AI & Deep Learning**
-    * *Core Interests:* Large Language Models (LLMs), RAG Pipelines, Model Fine-tuning, NLP, Convolutional Neural Networks (CNNs).
-    * *Frameworks & Tools:* **LangChain, TensorFlow, Scikit-learn, PyTorch.**
-
-* **Data Science & Machine Learning**
-    * *Skills:* Data Analysis, Feature Engineering, Statistical Modeling, Data Visualization.
-    * *Libraries:* **NumPy, Pandas, Matplotlib, Seaborn.**
-
-* **Programming & Development Tools**
-    * *Languages:* **Python, C++, SQL, HTML/CSS.**
-    * *Tools:* **Git, GitHub, Jupyter, Google Colab.**
+I'm passionate about the full ML lifecycle — from data pipelines and model calibration to deploying GenAI-powered applications. You can find my work across the repositories below.
 
 ---
 
+### 🔭 What I've worked on
 
--->
+- **[InterviewFlow](#)** — Multi-agent adaptive technical interviewer built with LangGraph, featuring conditional routing and a self-correcting feedback loop.
+- **[LoRaGuard](#)** — Probabilistic adversarial RF device authentication using a Multi-Task ResNet, Bayesian MC Dropout, and FGSM-based hardening.
+- **[FailSafe](#)** — Student at-risk early warning system with XGBoost, SHAP-driven interventions, and a FastAPI + PostgreSQL backend.
+- **[MediguideAI](#)** — Generative AI healthcare chatbot using a RAG pipeline over 250,000+ clinical dialogues.
+
+---
+
+### 🛠️ Skills & Tools
+
+**Generative AI & Deep Learning**
+- *Core interests:* LLMs, RAG pipelines, multi-agent systems, adversarial ML, model calibration.
+- *Frameworks:* LangChain, LangGraph, PyTorch, Scikit-learn.
+
+**Machine Learning & Data Science**
+- *Skills:* Feature engineering, model calibration, statistical validation (KS, PSI, CAP), SHAP explainability.
+- *Libraries:* NumPy, Pandas, Matplotlib, Seaborn, XGBoost, LightGBM.
+
+**Backend & Development**
+- *Languages:* Python, C++, SQL.
+- *Tools/Frameworks:* FastAPI, Docker, PostgreSQL, MySQL, Git, GitHub.
+
+---
+
+
+
+
